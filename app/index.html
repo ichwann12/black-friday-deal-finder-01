@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Finds — Black Friday Deal Finder 2026</title>
+<meta name="description" content="38 real Black Friday deals checked on 27 Nov 2026, with sale price, usual price, discount and an honest verdict on each.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Black Friday &amp; Cyber Monday 2026</p>
+    <h1>Friday Finds</h1>
+    <p class="tagline">Real deals, checked by hand today — sale price, usual price, and an honest verdict on whether each one is actually a deal.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Search and filter deals">
+    <div class="search-row">
+      <label for="search">Search deals</label>
+      <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “vacuum”…" autocomplete="off">
+    </div>
+    <div class="filters">
+      <label>Category
+        <select id="category">
+          <option value="all">All categories</option>
+        </select>
+      </label>
+      <label>Store
+        <select id="store">
+          <option value="all">All stores</option>
+        </select>
+      </label>
+      <label>Discount
+        <select id="discount">
+          <option value="0">Any discount</option>
+          <option value="30">30% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict">
+          <option value="all">Any verdict</option>
+          <option value="new-low">New low only</option>
+          <option value="strong">Strong price</option>
+          <option value="routine">Routine sale</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="best-first">Best deals first</option>
+          <option value="biggest-discount">Biggest discount</option>
+          <option value="lowest-price">Lowest price</option>
+          <option value="biggest-saving">Biggest saving ($)</option>
+        </select>
+      </label>
+      <button id="reset" type="button">Reset</button>
+    </div>
+  </section>
+
+  <p id="summary" class="summary" aria-live="polite"></p>
+  <p id="count-line" class="count-line"></p>
+
+  <section id="grid" class="grid" aria-live="polite"></section>
+
+  <section class="how">
+    <h2>How to read this board</h2>
+    <ul>
+      <li><span class="verdict new-low">NEW LOW</span> — the lowest price the sources have tracked for this product.</li>
+      <li><span class="verdict strong">STRONG PRICE</span> — a real cut worth acting on before Cyber Monday.</li>
+      <li><span class="verdict routine">ROUTINE SALE</span> — a small or ordinary markdown; only buy if you needed it anyway.</li>
+      <li>Every card shows the store, the sale price, the usual price, the discount, when the price was checked and where it was read. Discounts are computed from the two prices shown.</li>
+      <li>Prices move fast on Black Friday — check the store page before you pay. All 38 deals were checked 27 Nov 2026, 17:05 WIB.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Friday Finds — an independent deal board. Not affiliated with Amazon, Best Buy, Walmart, Target, or any brand listed. Store names belong to their owners; links go to the store's own search for the product.</p>
+</footer>
+</body>
+</html>
